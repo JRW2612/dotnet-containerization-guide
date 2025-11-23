@@ -1,0 +1,12 @@
+# Azure DevOps Pipeline
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- task: Docker@2
+  inputs:
+    command: build
+    dockerfile: Dockerfile
